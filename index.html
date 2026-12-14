@@ -46,8 +46,12 @@
       <div><label for="title">টাইটেল (ঐচ্ছিক)</label><input type="text" id="title" value="Class-7 Math Olympiad 2025"></div>
       <div><label for="section">সেকশন হেডিং (ঐচ্ছিক, যেমন: সহজ)</label><input type="text" id="section"></div>
     </div>
-    <label for="file">টেক্সট পেস্ট করুন অথবা .txt ফাইল বেছে নিন</label>
-    <input type="file" id="file" accept=".txt"><br><br>
+    <label for="file">টেক্সট পেস্ট করুন অথবা ফাইল আপলোড করুন</label>
+    <div id="drop" class="drop">
+      <input type="file" id="file" accept=".txt,.docx" multiple hidden>
+      <button type="button" id="pick" class="alt">📄 Word (.docx) / .txt ফাইল বেছে নিন</button>
+      <small>অথবা ফাইল এখানে টেনে এনে ছাড়ুন · সাধারণ Word ফাইল ও আগে বানানো বক্স-কপি Word ফাইল, দুটোই চলবে · একসাথে একাধিক ফাইলও দিতে পারেন</small>
+    </div>
     <textarea id="text" placeholder="01 || ICT&#10;প্রশ্ন || Question&#10;(a) ... || (a) ...&#10;..."></textarea>
     <div class="btns"><button id="go">Word ফাইল বানাও</button><button id="sample" class="alt">নমুনা ফরম্যাট দেখো</button></div>
     <div id="msg"></div>
@@ -55,7 +59,9 @@
   <footer>© 2026 তারিকুল ইসলাম (সুমন) · TIS Academy</footer>
 </div>
 <script src="assets/docx.iife.js"></script>
+<script src="assets/jszip.min.js"></script>
 <script src="js/converter.js"></script>
+<script src="js/docx-reader.js"></script>
 <script src="js/app.js"></script>
 </body>
 </html>

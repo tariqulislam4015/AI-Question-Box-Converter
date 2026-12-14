@@ -45,3 +45,6 @@ footer{text-align:center;color:var(--muted);font-size:13px;margin-top:22px}
 .cta-btn.repo{border:1px solid var(--p);color:var(--p)}
 .dot{width:10px;height:10px;border-radius:50%;background:#fff;animation:blink 1.4s ease-in-out infinite}
 @keyframes blink{0%,100%{opacity:1;box-shadow:0 0 0 0 rgba(255,255,255,.8)}50%{opacity:.5;box-shadow:0 0 0 7px rgba(255,255,255,0)}}
+
+.drop{border:2px dashed var(--line);border-radius:14px;padding:16px;text-align:center;transition:border-color .25s,background .25s;margin-bottom:10px}
+.drop.on{border-color:var(--p);background:rgba(37,99,235,.08)}.drop small{display:block;margin-top:8px;color:var(--muted);font-size:12.5px}
