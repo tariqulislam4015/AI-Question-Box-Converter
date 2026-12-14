@@ -1,0 +1,28 @@
+# AI Question Box Converter
+
+প্রশ্নের টেক্সটকে এক ক্লিকে **বক্স-ফরম্যাটের Word (.docx)** ফাইলে রূপান্তর করার টুল। ইন্টারনেট ছাড়াও চলে (লাইব্রেরি রিপোর মধ্যেই আছে), সবকিছু ব্রাউজারেই হয়।
+
+## ব্যবহার
+1. `index.html` ডাবল-ক্লিক করে ব্রাউজারে খুলুন (অথবা GitHub Pages লিংকে যান)।
+2. টেক্সট পেস্ট করুন বা `.txt` ফাইল বেছে নিন।
+3. **Word ফাইল বানাও** চাপুন।
+
+## ইনপুট ফরম্যাট
+```
+01 || ICT
+প্রশ্ন বাংলায় || Question in English
+(a) অপশন || (a) Option
+(b) ... (c) ... (d) ...
+[এখানে বিস্তারিত সমাধানের ব্যাখ্যা: ...] || [Detailed explanation text: ...]
+b || 1
+```
+`<br>` দিলে নতুন লাইন হয়। `নিচের উদ্দীপকের আলোকে ... || ...` ধরনের লাইন আলাদা বক্স হয়। `[Topic Name: ...]` লাইন বাদ যায়। উদাহরণ: `sample/` ফোল্ডার।
+
+## ফোল্ডার
+`index.html` · `css/` · `js/converter.js` (মূল কনভার্টার) · `js/app.js` · `assets/` · `sample/`
+
+## লেখক
+**তারিকুল ইসলাম (সুমন)** — Msc Mathematics  
+[YouTube](https://www.youtube.com/@tis.academy24) · [Facebook](https://www.facebook.com/tariqul.islam.422531/) · [WhatsApp](https://wa.me/8801755489719) · [GitHub](https://github.com/tariqulislam4015)
+
+License: MIT. ব্যবহৃত লাইব্রেরি: [docx](https://github.com/dolanmiu/docx) (MIT).
