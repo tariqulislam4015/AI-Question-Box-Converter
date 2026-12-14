@@ -21,3 +21,6 @@ $("go").onclick = async () => {
       (r.stats.warnings.length ? '<br><span class="warn">সতর্কতা:\n' + r.stats.warnings.join("\n") + "</span>" : "");
   } catch (e) { msg.innerHTML = '<span class="warn">ত্রুটি: ' + e.message + "</span>"; }
 };
+
+// অনলাইন (github.io) পেজে LIVE DEMO বাটন লুকানো থাকবে
+if (location.hostname.endsWith("github.io")) $("demoBtn").style.display = "none";
