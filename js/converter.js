@@ -38,7 +38,7 @@ function qbConvert(docx, text, opts) {
         const [b, e] = split(ln[i]); i++;
         rows.push([unwrap(b, /^এখানে বিস্তারিত সমাধানের ব্যাখ্যা\s*:\s*/), unwrap(e, /^Detailed explanation text\s*:\s*/i)]);
       } else stats.warnings.push("প্রশ্ন " + m[1] + ": ব্যাখ্যা পাওয়া যায়নি");
-      if (i < ln.length && /^[a-dA-D]\s*\|\|\s*\S+$/.test(ln[i])) { rows.push(split(ln[i])); i++; }
+      if (i < ln.length && /^(?:[a-dA-D]|-)\s*\|\|\s*\S+$/.test(ln[i])) { const a = split(ln[i]); if (a[0] === "-") a[0] = ""; rows.push(a); i++; }
       else stats.warnings.push("প্রশ্ন " + m[1] + ": উত্তর লাইন (যেমন b || 1) পাওয়া যায়নি");
       kids.push(mkTable(rows), gap()); stats.questions++;
     } else if (ln[i].includes("||")) {

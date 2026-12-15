@@ -39,13 +39,16 @@ async function readDocxToText(file) {
     return rows.filter((r) => r.length >= 2).map(pair);                     // উদ্দীপক বা অন্য বক্স
   };
 
-  const blocks = [];
+  const blocks = [], allParas = [];
   for (const el of Array.from(body.children)) {
     if (el.localName === "tbl") blocks.push(tableLines(el).join("\n"));
     else if (el.localName === "p") {
       const t = paraText(el, "\n");   // Shift+Enter থাকলেও আলাদা লাইন ধরা হবে
+      if (t) allParas.push(t);
       if (t.includes("||") || t.startsWith("[Topic Name:")) blocks.push(t);
     }
   }
-  return blocks.filter(Boolean).join("\n\n");
+  // || ফরম্যাট বা বক্স না থাকলে (AI Teacher স্টাইল) সব প্যারাগ্রাফ নেওয়া হয়
+  const found = blocks.filter(Boolean);
+  return found.length ? found.join("\n\n") : allParas.join("\n");
 }
