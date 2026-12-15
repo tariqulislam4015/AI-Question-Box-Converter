@@ -1,3 +1,4 @@
+window.__appVersion = "3";
 const $ = (id) => document.getElementById(id);
 const SAMPLE_STD = `01 || ICT
 প্রশ্ন বাংলায় || Question in English

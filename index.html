@@ -7,7 +7,7 @@
 <meta name="description" content="প্রশ্নের টেক্সটকে এক ক্লিকে বক্স-ফরম্যাটের Word (.docx) ফাইলে রূপান্তর করুন। তৈরি: তারিকুল ইসলাম (সুমন)">
 <link rel="icon" type="image/svg+xml" href="assets/favicon.svg">
 <link href="https://fonts.googleapis.com/css2?family=Noto+Sans+Bengali:wght@400;600;800&display=swap" rel="stylesheet">
-<link rel="stylesheet" href="css/style.css">
+<link rel="stylesheet" href="css/style.css?v=3">
 </head>
 <body>
 <div class="wrap">
@@ -72,11 +72,14 @@
   </section>
   <footer>© 2026 তারিকুল ইসলাম (সুমন) · TIS Academy</footer>
 </div>
-<script src="assets/docx.iife.js"></script>
-<script src="assets/jszip.min.js"></script>
-<script src="js/converter.js"></script>
-<script src="js/docx-reader.js"></script>
-<script src="js/ai-parser.js"></script>
-<script src="js/app.js"></script>
+<script src="assets/docx.iife.js?v=3"></script>
+<script src="assets/jszip.min.js?v=3"></script>
+<script src="js/converter.js?v=3"></script>
+<script src="js/docx-reader.js?v=3"></script>
+<script src="js/ai-parser.js?v=3"></script>
+<script src="js/app.js?v=3"></script>
+<div id="verWarn" style="display:none;position:fixed;left:10px;right:10px;bottom:10px;z-index:9;background:#fef3c7;color:#92400e;border:1px solid #f59e0b;border-radius:10px;padding:10px 14px;font-size:14px">
+⚠️ পেজের ফাইলগুলো মিলছে না (পুরনো ফাইল ক্যাশে বা GitHub-এ রয়ে গেছে)। <b>Ctrl + F5</b> চাপুন; না হলে <code>js/app.js</code>, <code>js/ai-parser.js</code> ও <code>index.html</code> নতুন ZIP থেকে আবার আপলোড করুন।</div>
+<script>window.addEventListener("load",function(){if(window.__appVersion!=="3"||typeof aiToStandard!=="function")document.getElementById("verWarn").style.display="block"});</script>
 </body>
 </html>
