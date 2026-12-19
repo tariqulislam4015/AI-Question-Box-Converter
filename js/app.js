@@ -1,4 +1,4 @@
-window.__appVersion = "3";
+window.__appVersion = "4";
 const $ = (id) => document.getElementById(id);
 const SAMPLE_STD = `01 || ICT
 প্রশ্ন বাংলায় || Question in English
@@ -25,7 +25,7 @@ function convertInput() {
   }
   const r = aiToStandard(src, { subject: $("subject").value.trim() || "Math", marks: $("marks").value.trim() || "1", guess: $("guess").checked });
   $("output").value = r.text;
-  let t = "AI Teacher স্টাইল ধরা হয়েছে: " + r.count + "টি প্রশ্ন।";
+  let t = "AI Teacher স্টাইল ধরা হয়েছে: " + r.count + "টি প্রশ্ন (বাংলা " + r.bn + "টি → বাম বক্স, ইংরেজি " + r.en + "টি → ডান বক্স)।";
   if (r.guessed.length) t += "\nঅনুমান করা উত্তর (যাচাই করুন): " + r.guessed.join(", ");
   if (r.noAnswer.length) t += "\nউত্তর পাওয়া যায়নি (বক্সে ফাঁকা থাকবে, ডান বক্সে 'b || 1' এভাবে বসাতে পারেন): প্রশ্ন " + r.noAnswer.join(", ");
   if (r.warnings.length) t += "\nসতর্কতা: " + r.warnings.join("; ");

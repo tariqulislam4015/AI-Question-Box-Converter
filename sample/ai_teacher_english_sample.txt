@@ -1,0 +1,56 @@
+1. Observe the following information—
+(i) 1 hectare = 3.47 acres (approx.)
+(ii) 1 metric ton = 100 kilograms
+(iii) 1 liter of water weighs = 1 kilogram
+Which of the following is correct?
+a) i
+b) ii
+c) iii
+d) i and iii
+Solve: 
+1 hectare = 2.47 acres
+1 metric ton = 1000 kilograms
+
+Answer the next two questions based on the following stimulus:
+The height of a triangle is twice its base. The area of the triangle is 64 square meters.
+2. What is the base of the triangle in meters?
+a) 7 meters
+b) 8 meters
+c) 12 meters
+d) 4 meters
+Solve: Let,
+Base = x meters
+Height = 2×x meters
+64 = 1/2 × x × 2x
+∴ x = 8 meters
+
+3. The area of the triangle in the stimulus in square cm units is—
+a) 6400 sq cm b) 6.4 sq cm c) 640000 sq cm d) 64 sq cm
+Solve: 1 sq m = 10000 sq cm
+64 sq m = (64 × 10000) sq cm
+= 640000 sq cm
+
+07. What is the weight of 6000 cubic cm of pure water? [Temperature = 4° Celsius]
+a) 660 grams b) 60 kg c) 6000 grams d) 0.6 kg
+Solve: At 4° Celsius temperature, the weight of 1 cubic cm of pure water = 1 gram.
+
+11. 3.22 km = how many miles?
+a) 2
+b) 3
+c) 4
+d) 5
+Solve: 1 mile = 1.61 km
+∴ 3.22 km = 3.22 / 1.61 miles
+= 2 miles
+
+15. What is the length of the room in meters?
+a) 5
+b) 15
+c) 20
+d) 25
+Solve: Let,
+Width of the room = x meters
+x × 3x = 75
+x = 5 meters
+∴ Length = 5 × 3 meters
+= 15 meters
