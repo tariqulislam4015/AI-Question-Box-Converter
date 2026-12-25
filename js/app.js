@@ -1,4 +1,4 @@
-window.__appVersion = "4";
+window.__appVersion = "5";
 const $ = (id) => document.getElementById(id);
 const SAMPLE_STD = `01 || ICT
 প্রশ্ন বাংলায় || Question in English
@@ -12,12 +12,18 @@ const SAMPLE_AI = `1. ত্রিভুজের ভূমি ৮ মি. ও �
 a) ২০ বর্গ মি. b) ৪০ বর্গ মি. c) ১৩ বর্গ মি. d) ৮০ বর্গ মি.
 Solve: ক্ষেত্রফল = 1/2 × ৮ × ৫
 =২০ বর্গ মি.`;
-const detect = (t) => (/^\s*\d+\s*\|\|/m.test(t) ? "std" : "ai");
+const detect = (t) => (qbHasPipe(t) ? "pipe" : /^\s*\d+\s*\|\|/m.test(t) ? "std" : "ai");
 
 function convertInput() {
   const src = $("input").value, info = $("info");
   if (!src.trim()) { $("output").value = ""; info.textContent = ""; return false; }
   const mode = $("mode").value, kind = mode === "auto" ? detect(src) : mode;
+  if (kind === "pipe") {
+    const t = qbPipeToBox(src);
+    $("output").value = t;
+    info.textContent = "AI Teacher Word টেবিল (| 01 | Phy |) ধরা হয়েছে: " + (t.match(/^\s*\d+\s*\|\|/gm) || []).length + "টি প্রশ্ন।";
+    return true;
+  }
   if (kind === "std") {
     $("output").value = src.trim();
     info.textContent = "|| ফরম্যাট ধরা হয়েছে (" + (src.match(/^\s*\d+\s*\|\|/gm) || []).length + "টি প্রশ্ন)।";
