@@ -1,0 +1,31 @@
+[Topic Name: **নেটওয়ার্কের ধারণা ও উপাদান, Ref. Book-1_Page No. 19-20, Lec-02**]
+
+01 || ICT
+নেটওয়ার্কে যুক্ত কম্পিউটারগুলোর মধ্যে তথ্য আদান-প্রদানের নির্দিষ্ট নিয়ম বা ভাষাকে কী বলা হয়? || What is the specific set of rules or language used for transmitting data between computers in a network called?
+(a) ক্লায়েন্ট || (a) Client
+(b) প্রোটোকল || (b) Protocol
+(c) মিডিয়া || (c) Media
+(d) রিসোর্স || (d) Resource
+[এখানে বিস্তারিত সমাধানের ব্যাখ্যা: নেটওয়ার্কে কম্পিউটারগুলোর মধ্যে তথ্য আদান-প্রদান করার জন্য নির্দিষ্ট কিছু নিয়ম মেনে চলতে হয়, যাকে প্রোটোকল বলে।] || [Detailed explanation text: Computers in a network must follow certain rules to exchange information, which is called a protocol.]
+b || 1
+
+07 || ICT
+কম্পিউটার নেটওয়ার্ক ব্যবহারের মাধ্যমে সহজেই করা যায়— <br> i. হার্ডওয়্যার রিসোর্স শেয়ারিং <br> ii. সফটওয়্যার ও ফাইল আদান-প্রদান <br> iii. কম্পিউটারের অভ্যন্তরীণ মেমোরির কার্যক্ষমতা বৃদ্ধি <br> নিচের কোনটি সঠিক? || Tasks that can be easily accomplished using a computer network— <br> i. Hardware resource sharing <br> ii. Software and file sharing <br> iii. Increasing internal memory capacity of a computer <br> Which of the following is correct?
+(a) i ও ii || (a) i & ii
+(b) i ও iii || (b) i & iii
+(c) ii ও iii || (c) ii & iii
+(d) i, ii ও iii || (d) i, ii & iii
+[এখানে বিস্তারিত সমাধানের ব্যাখ্যা: কম্পিউটার নেটওয়ার্কের মাধ্যমে হার্ডওয়্যার রিসোর্স ও সফটওয়্যার শেয়ার করা যায়, কিন্তু এটি RAM বৃদ্ধি করে না।] || [Detailed explanation text: Hardware resources and software can be shared, but it does not increase RAM.]
+a || 0
+
+নিচের উদ্দীপকের আলোকে পরবর্তী দুইটি প্রশ্নের উত্তর দাও: || Answer next two questions according to the stem below:
+আরিফ তার কম্পিউটার ল্যাবের ১০টি কম্পিউটারকে এমনভাবে নেটওয়ার্কভুক্ত করল যেখানে প্রতিটি কম্পিউটার সরাসরি অন্য প্রতিটি কম্পিউটারের সাথে সংযুক্ত। || Arif networked 10 computers in his computer lab in such a way that every computer is directly connected to every other computer.
+
+08 || ICT
+আরিফ তার ল্যাবে কোন ধরনের নেটওয়ার্ক টপোলজি ব্যবহার করেছে? || Which type of network topology has Arif used in his lab?
+(a) স্টার টপোলজি || (a) Star topology
+(b) রিং টপোলজি || (b) Ring topology
+(c) মেশ টপোলজি || (c) Mesh topology
+(d) ট্রি টপোলজি || (d) Tree topology
+[এখানে বিস্তারিত সমাধানের ব্যাখ্যা: যে টপোলজিতে প্রতিটি কম্পিউটার অন্য সবার সাথে সরাসরি যুক্ত থাকে তাকে মেশ টপোলজি বলা হয়।] || [Detailed explanation text: The topology where every computer is directly connected to all others is called Mesh Topology.]
+c || 1
